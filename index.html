@@ -1,118 +1,805 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Data Analyst Portfolio</title>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Dinuri Abeyanayake | Data Analyst Portfolio</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
+    <!-- NAVIGATION BAR -->
+
     <nav>
-        <h2>My Portfolio</h2>
-        <div>
+        <div class="logo">DA | Portfolio</div>
+
+        <div class="nav-links">
             <a href="#home">Home</a>
-            <a href="#about">About</a>
+            <a href="#about">About Me</a>
             <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
-            <a href="#certificates">Certificates</a>
+            <a href="#certificates">Certifications</a>
             <a href="#contact">Contact</a>
         </div>
     </nav>
 
+
+    <!-- HOME SECTION -->
+
     <header id="home">
-        <img src="images/profile.jpg" class="profile" alt="Profile photo">
-        <h1>Hello, I'm Your Name</h1>
+
+        <img src="images/profile.jpg"
+             class="profile"
+             alt="Dinuri Abeyanayake">
+
+        <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+        <h1>Dinuri Abeyanayake</h1>
+
         <h2>Aspiring Data Analyst</h2>
-        <p>Turning data into meaningful insights.</p>
-        <a href="CV.pdf" class="button" download>Download CV</a>
+
+        <p class="hero-description">
+            Passionate about transforming data into meaningful
+            insights through data analytics, visualization,
+            data science and artificial intelligence.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#projects" class="button">
+                Explore My Projects
+            </a>
+
+            <a href="Data Analyst cv.pdf" class="button outline" download>
+                Download CV
+            </a>
+
+        </div>
+
     </header>
 
+
+    <!-- ABOUT ME SECTION -->
+
     <section id="about">
+
+        <p class="section-label">GET TO KNOW ME</p>
+
         <h2>About Me</h2>
+
         <p>
-            I am an aspiring Data Analyst with an interest in
-            data analysis, visualization and business intelligence.
-            I enjoy working with data to identify patterns,
-            solve problems and support decision-making.
-            I am currently developing my technical and professional
-            skills through online courses and practical projects.
+            I am an aspiring Data Analyst with a strong interest
+            in data analysis, data visualization, data science
+            and artificial intelligence.
         </p>
+
+        <p>
+            I am continuously developing my technical and
+            professional skills through online courses,
+            practical projects and independent learning.
+            My learning experience includes SQL programming,
+            data visualization, machine learning and
+            AI engineering.
+        </p>
+
+        <p>
+            My career goal is to become a skilled Data Analyst
+            who can transform raw data into meaningful insights
+            and support effective business decision-making.
+        </p>
+
+        <div class="about-grid">
+
+            <div class="info-card">
+                <h3>Career Goal</h3>
+                <p>Data Analyst</p>
+            </div>
+
+            <div class="info-card">
+                <h3>Areas of Interest</h3>
+                <p>Data Analytics, Data Science and AI</p>
+            </div>
+
+            <div class="info-card">
+                <h3>Professional Development</h3>
+                <p>Continuous Learning and Practical Projects</p>
+            </div>
+
+        </div>
+
     </section>
+
+
+    <!-- SKILLS SECTION -->
 
     <section id="skills">
-        <h2>Technical Skills</h2>
-        <div class="skills">
-            <span>Python</span>
-            <span>SQL</span>
-            <span>Microsoft Excel</span>
-            <span>Power BI</span>
-            <span>Pandas</span>
-            <span>Matplotlib</span>
-            <span>Data Cleaning</span>
-            <span>Data Visualization</span>
+
+        <p class="section-label">WHAT I AM LEARNING</p>
+
+        <h2>Technical and Professional Skills</h2>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+
+                <h3>Data Analytics</h3>
+
+                <div class="skill-tags">
+                    <span>Data Analysis</span>
+                    <span>SQL Programming</span>
+                    <span>Data Visualization</span>
+                    <span>Data Storytelling</span>
+                    <span>Data Science</span>
+                </div>
+
+            </div>
+
+            <div class="skill-card">
+
+                <h3>Programming and Tools</h3>
+
+                <div class="skill-tags">
+                    <span>Python</span>
+                    <span>SQL</span>
+                    <span>GitHub</span>
+                    <span>VS Code</span>
+                    <span>LangChain</span>
+                    <span>LangGraph</span>
+                    <span>FastAPI</span>
+                    <span>Gradio</span>
+                </div>
+
+            </div>
+
+            <div class="skill-card">
+
+                <h3>Artificial Intelligence</h3>
+
+                <div class="skill-tags">
+                    <span>Machine Learning</span>
+                    <span>Generative AI</span>
+                    <span>Large Language Models</span>
+                    <span>RAG Systems</span>
+                    <span>Multi-Agent Systems</span>
+                    <span>MCP</span>
+                    <span>LLMOps</span>
+                </div>
+
+            </div>
+
+            <div class="skill-card">
+
+                <h3>Professional Skills</h3>
+
+                <div class="skill-tags">
+                    <span>Communication</span>
+                    <span>Analytical Thinking</span>
+                    <span>Problem Solving</span>
+                    <span>Continuous Learning</span>
+                    <span>Time Management</span>
+                </div>
+
+            </div>
+
         </div>
+
     </section>
 
-    <section id="projects">
-        <h2>My Projects</h2>
 
-        <div class="card">
-            <img src="images/project1.png" alt="Project results">
-            <h3>Data Analysis Project</h3>
-            <p>
-                A practical project involving data cleaning,
-                exploratory data analysis and visualization
-                using Python.
-            </p>
-            <a class="button"
-               href="https://github.com/YOURUSERNAME"
-               target="_blank" rel="noopener">
-                View Project
-            </a>
+    <!-- PROJECTS SECTION -->
+
+    
+<!-- PROJECTS SECTION -->
+
+<section id="projects">
+
+    <p class="section-label">PRACTICAL EXPERIENCE</p>
+
+    <h2>My Projects</h2>
+
+    <p class="section-description">
+        Projects that demonstrate my practical experience
+        in data analysis, machine learning, artificial
+        intelligence and software development.
+    </p>
+
+    <div class="project-grid">
+
+        <!-- PROJECT 1: CLINICAL DECISION SUPPORT SYSTEM -->
+
+        <div class="project-card">
+
+            <div class="project-banner analytics-banner">
+                MACHINE LEARNING & EXPLAINABLE AI
+            </div>
+
+            <div class="project-content">
+
+                <h3>
+                    Predictive and Explainable Clinical
+                    Decision Support System
+                </h3>
+
+                <p class="provider">
+                    Healthcare Analytics and Artificial Intelligence
+                </p>
+
+                <p>
+                    A clinical decision support system developed
+                    to support heart disease prediction using
+                    machine learning, explainable AI and
+                    retrieval-augmented medical knowledge
+                    integration.
+                </p>
+
+                <h4>Key Features</h4>
+
+                <ul>
+                    <li>Data preprocessing and analysis</li>
+
+                    <li>Machine learning-based prediction</li>
+
+                    <li>Explainable AI using SHAP</li>
+
+                    <li>Medical knowledge retrieval using RAG</li>
+
+                    <li>Clinical decision support interface</li>
+                </ul>
+
+                <h4>Technologies Used</h4>
+
+                <div class="skill-tags">
+
+                    <span>Python</span>
+                    <span>Next.js</span>
+                    <span>FastAPI</span>
+                    <span>XGBoost</span>
+                    <span>SHAP</span>
+                    <span>LangChain</span>
+                    <span>Pinecone</span>
+                    <span>BioMistral</span>
+
+                </div>
+
+                <a href="https://github.com/DinuriSithu/Heart_Disease_CDSS"
+                   target="_blank"
+                   rel="noopener"
+                   class="button">
+
+                    View GitHub Project
+
+                </a>
+
+            </div>
+
         </div>
 
-    </section>
+
+        <!-- PROJECT 2: MCP MULTI-AGENT TRAVEL PLANNER -->
+
+        <div class="project-card">
+
+            <div class="project-banner">
+                ARTIFICIAL INTELLIGENCE
+            </div>
+
+            <div class="project-content">
+
+                <h3>MCP-Based Multi-Agent Travel Planner</h3>
+
+                <p class="provider">
+                    STEMLink AI Engineering Bootcamp
+                </p>
+
+                <p>
+                    This project focuses on enhancing an
+                    existing multi-agent travel planning
+                    application by integrating Model Context
+                    Protocol (MCP) servers, improving the
+                    user interface and preparing the
+                    application for deployment.
+                </p>
+
+                <h4>Key Features</h4>
+
+                <ul>
+                    <li>Integration of external services using MCP</li>
+
+                    <li>Multi-agent travel planning workflow</li>
+
+                    <li>AI-powered travel recommendations</li>
+
+                    <li>Improved user interface</li>
+
+                    <li>Application deployment preparation</li>
+                </ul>
+
+                <h4>Technologies Used</h4>
+
+                <div class="skill-tags">
+
+                    <span>Python</span>
+                    <span>LangChain</span>
+                    <span>LangGraph</span>
+                    <span>FastAPI</span>
+                    <span>Gradio</span>
+                    <span>MCP</span>
+
+                </div>
+
+                <a href="https://github.com/DinuriSithu/Tripweaver---Multi-agent-travel-planner-"
+                   target="_blank"
+                   rel="noopener"
+                   class="button">
+
+                    View GitHub Project
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+    <!-- CERTIFICATIONS SECTION -->
 
     <section id="certificates">
+
+        <p class="section-label">CONTINUOUS LEARNING</p>
+
         <h2>Professional Certifications</h2>
 
-        <div class="card">
-            <h3>Course Name 1</h3>
-            <p>Course Provider</p>
-            <a href="certificates/certificate1.pdf"
-               target="_blank" rel="noopener">
-                View Certificate
-            </a>
+        <p class="section-description">
+            I continuously develop my technical and professional
+            skills through industry-relevant courses and practical
+            learning activities in data analytics, data science
+            and artificial intelligence.
+        </p>
+
+
+        <!-- LEARNING STATISTICS -->
+
+        <div class="certificate-stats">
+
+            <div class="stat">
+                <h3>7</h3>
+                <p>Completed Courses</p>
+            </div>
+
+            <div class="stat">
+                <h3>10h 13m</h3>
+                <p>LinkedIn Learning</p>
+            </div>
+
+            <div class="stat">
+                <h3>2</h3>
+                <p>Learning Platforms</p>
+            </div>
+
         </div>
 
-        <div class="card">
-            <h3>Course Name 2</h3>
-            <p>Course Provider</p>
-            <a href="certificates/certificate2.pdf"
-               target="_blank" rel="noopener">
-                View Certificate
-            </a>
+
+        <div class="certificate-grid">
+
+
+            <!-- CERTIFICATE 1: AI ENGINEERING BOOTCAMP -->
+
+            <div class="certificate-card featured">
+
+                <span class="achievement">High Achiever</span>
+
+                <p class="provider">STEMLink</p>
+
+                <h3>AI Engineering Bootcamp</h3>
+
+                <p class="certificate-date">
+                    Completed: 26 November 2026
+                </p>
+
+                <img src="images/ai-bootcamp.png"
+                     class="bootcamp-image"
+                     alt="AI Engineering Bootcamp Certificate"
+                     loading="lazy">
+
+                <p>
+                    Completed five levels of AI engineering
+                    training covering generative AI, large
+                    language models, retrieval-augmented
+                    generation, multi-agent systems, production
+                    deployment, LLMOps and fine-tuning.
+                </p>
+
+                <h4>Course Content</h4>
+
+                <ul>
+                    <li>Level 1: GenAI Foundations and LLMs</li>
+                    <li>Level 2: RAG Systems</li>
+                    <li>Level 3: AI Agents and Multi-Agent Systems</li>
+                    <li>Level 4: Production Deployment and LLMOps</li>
+                    <li>Level 5: Advanced Topics and Fine-Tuning</li>
+                </ul>
+
+                <p>
+                    <strong>Project:</strong>
+                    Production-Grade MCP Multi-Agent Travel Planner
+                </p>
+
+                <div class="skill-tags">
+                    <span>Generative AI</span>
+                    <span>LLMs</span>
+                    <span>RAG</span>
+                    <span>AI Agents</span>
+                    <span>MCP</span>
+                    <span>LLMOps</span>
+                </div>
+
+                <a href="certificates/ai-bootcamp.webp"
+                   target="_blank"
+                   rel="noopener"
+                   class="certificate-button">
+                    View Certificate
+                </a>
+
+            </div>
+
+
+            <!-- CERTIFICATE 2: INTRODUCTION TO DATA SCIENCE -->
+
+            <div class="certificate-card">
+
+                <p class="provider">LinkedIn Learning</p>
+
+                <h3>Introduction to Data Science</h3>
+
+                <p class="certificate-date">
+                    Completed: 28 November 2026
+                </p>
+
+                <p class="duration">
+                    Duration: 1 hour 58 minutes
+                </p>
+
+                <p>
+                    Developed foundational knowledge of data
+                    science and its application to data-driven
+                    problem-solving.
+                </p>
+
+                <div class="skill-tags">
+                    <span>Data Science</span>
+                </div>
+
+                <a href="certificates/Introduction%20to%20Data%20Science.pdf"
+                   target="_blank"
+                   rel="noopener"
+                   class="certificate-button">
+                    View Certificate
+                </a>
+
+            </div>
+
+
+            <!-- CERTIFICATE 3: MACHINE LEARNING -->
+
+            <div class="certificate-card">
+
+                <p class="provider">LinkedIn Learning</p>
+
+                <h3>
+                    Artificial Intelligence Foundations:
+                    Machine Learning
+                </h3>
+
+                <p class="certificate-date">
+                    Completed: 29 November 2026
+                </p>
+
+                <p class="duration">
+                    Duration: 1 hour 56 minutes
+                </p>
+
+                <p>
+                    Developed foundational knowledge of
+                    artificial intelligence and machine
+                    learning concepts.
+                </p>
+
+                <div class="skill-tags">
+                    <span>Machine Learning</span>
+                    <span>Artificial Intelligence</span>
+                    <span>AI Foundations</span>
+                </div>
+
+                <a href="certificates/machine-learning.pdf"
+                   target="_blank"
+                   rel="noopener"
+                   class="certificate-button">
+                    View Certificate
+                </a>
+
+            </div>
+
+
+            <!-- CERTIFICATE 4: DATA VISUALIZATION -->
+
+            <div class="certificate-card">
+
+                <p class="provider">LinkedIn Learning</p>
+
+                <h3>
+                    Data Visualization for Data Analysts
+                    and Analytics
+                </h3>
+
+                <p class="certificate-date">
+                    Completed: 30 November 2026
+                </p>
+
+                <p class="duration">
+                    Duration: 1 hour 44 minutes
+                </p>
+
+                <p>
+                    Developed data visualization knowledge
+                    to communicate analytical findings
+                    effectively.
+                </p>
+
+                <div class="skill-tags">
+                    <span>Data Visualization</span>
+                </div>
+
+                <a href="certificates/Data%20Visualization.pdf"
+                   target="_blank"
+                   rel="noopener"
+                   class="certificate-button">
+                    View Certificate
+                </a>
+
+            </div>
+
+
+            <!-- CERTIFICATE 5: SQL PROGRAMMING -->
+
+            <div class="certificate-card">
+
+                <p class="provider">LinkedIn Learning</p>
+
+                <h3>Learning SQL Programming</h3>
+
+                <p class="certificate-date">
+                    Completed: 30 November 2026
+                </p>
+
+                <p class="duration">
+                    Duration: 1 hour 48 minutes
+                </p>
+
+                <p>
+                    Developed SQL programming knowledge
+                    relevant to retrieving and working with
+                    structured data.
+                </p>
+
+                <div class="skill-tags">
+                    <span>SQL</span>
+                    <span>Database Queries</span>
+                </div>
+
+                <a href="certificates/Learning%20SQL%20Programming.pdf"
+                   target="_blank"
+                   rel="noopener"
+                   class="certificate-button">
+                    View Certificate
+                </a>
+
+            </div>
+
+
+            <!-- CERTIFICATE 6: SOFT SKILLS -->
+
+            <div class="certificate-card">
+
+                <p class="provider">LinkedIn Learning</p>
+
+                <h3>Soft Skills for Data Professionals</h3>
+
+                <p class="certificate-date">
+                    Completed: 30 November 2026
+                </p>
+
+                <p class="duration">
+                    Duration: 1 hour 16 minutes
+                </p>
+
+                <p>
+                    Developed awareness of professional
+                    soft skills relevant to data analytics
+                    and data science roles.
+                </p>
+
+                <div class="skill-tags">
+                    <span>Data Analytics</span>
+                    <span>Data Science</span>
+                    <span>Soft Skills</span>
+                </div>
+
+                <a href="certificates/Skills%20for%20Data.pdf"
+                   target="_blank"
+                   rel="noopener"
+                   class="certificate-button">
+                    View Certificate
+                </a>
+
+            </div>
+
+
+            <!-- CERTIFICATE 7: DATA STORYTELLING -->
+
+            <div class="certificate-card">
+
+                <p class="provider">LinkedIn Learning</p>
+
+                <h3>Data Visualization: Storytelling</h3>
+
+                <p class="certificate-date">
+                    Completed: 30 November 2026
+                </p>
+
+                <p class="duration">
+                    Duration: 1 hour 31 minutes
+                </p>
+
+                <p>
+                    Developed knowledge of data storytelling
+                    and visual communication to present
+                    meaningful analytical insights.
+                </p>
+
+                <div class="skill-tags">
+                    <span>Data Storytelling</span>
+                    <span>Data Visualization</span>
+                </div>
+
+                <a href="certificates/data-visualization%20Storytelling.pdf"
+                   target="_blank"
+                   rel="noopener"
+                   class="certificate-button">
+                    View Certificate
+                </a>
+
+            </div>
+
         </div>
 
     </section>
+
+
+    <!-- CAREER DEVELOPMENT SECTION -->
+
+    <section id="career">
+
+        <p class="section-label">MY FUTURE DIRECTION</p>
+
+        <h2>Career Development Goals</h2>
+
+        <div class="career-grid">
+
+            <div class="info-card">
+
+                <h3>Short-Term Goals</h3>
+
+                <ul>
+                    <li>Improve Python and SQL skills.</li>
+                    <li>Complete professional online courses.</li>
+                    <li>Develop practical data analysis projects.</li>
+                    <li>Improve data visualization skills.</li>
+                    <li>Build a professional portfolio.</li>
+                </ul>
+
+            </div>
+
+            <div class="info-card">
+
+                <h3>Long-Term Goals</h3>
+
+                <ul>
+                    <li>Secure a Data Analyst position.</li>
+                    <li>Gain professional industry experience.</li>
+                    <li>Develop advanced analytical skills.</li>
+                    <li>Improve business intelligence knowledge.</li>
+                    <li>Continue professional development.</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
 
     <section id="contact">
+
+        <p class="section-label">LET'S CONNECT</p>
+
         <h2>Contact Me</h2>
-        <p>Email: your.email@example.com</p>
-        <a href="https://www.linkedin.com/in/YOURUSERNAME/">
-            LinkedIn
-        </a>
-        |
-        <a href="https://github.com/YOURUSERNAME">
-            GitHub
-        </a>
+
+        <p>
+            I am interested in learning opportunities,
+            professional networking, internships and
+            entry-level opportunities in data analytics.
+        </p>
+
+        <div class="contact-grid">
+
+            <a href="mailto:dinurisithu@gmail.com"
+               class="contact-card">
+
+                <h3>Email</h3>
+                <p>Get in touch</p>
+
+            </a>
+
+            <a href="https://www.linkedin.com/in/dinuri-abeynayake-a69608294/"
+               target="_blank"
+
+               rel="noopener"
+               class="contact-card">
+
+                <h3>LinkedIn</h3>
+                <p>Connect with me</p>
+
+            </a>
+
+            <a href="https://github.com/DinuriSithu"
+               target="_blank"
+               rel="noopener"
+               class="contact-card">
+
+                <h3>GitHub</h3>
+                <p>Explore my repositories</p>
+
+            </a>
+
+        </div>
+
     </section>
 
+
+    <!-- FOOTER -->
+
     <footer>
-        <p>© 2026 Your Name | Data Analyst Portfolio</p>
+
+        <h3>Dinuri Abeyanayake</h3>
+
+        <p>Aspiring Data Analyst</p>
+
+        <p>
+            &copy; 2026 Dinuri Abeyanayake.
+            All Rights Reserved.
+        </p>
+
+        <p>Designed using HTML, CSS and GitHub Pages.</p>
+
+        <a href="#home" class="back-to-top">
+            Back to Top
+        </a>
+
     </footer>
 
 </body>
+
 </html>
